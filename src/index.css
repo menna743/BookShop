@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.primary-btn,
+.main-btn {
+    width: 79px;
+    height: 44px;
+    padding: 8px 16px;
+    background-color: #d9176c;
+    color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #d9176c;
+    gap: 10px;
+    
+}
+
+
+.main-btn {
+    width: 91px;
+    background-color: #ffffff;
+    color: #d9176c;
+}
+
+.text-style{
+    color: #22222280;
+    font-weight: 400;
+    font-size:16px;
+}
+
+
